@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Student Management System | Login</title>
+
+    <link rel="stylesheet" th:href="@{/css/login.css}">
+
+</head>
+
+<body>
+
+<div class="login-container">
+
+    <div class="login-box">
+
+        <h1>Student Management System</h1>
+
+        <p>Login to Continue</p>
+
+        <form action="/dashboard" method="get">
+
+            <div class="input-group">
+
+                <label>Username</label>
+
+                <input type="text"
+                       placeholder="Enter Username"
+                       required>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Password</label>
+
+                <input type="password"
+                       placeholder="Enter Password"
+                       required>
+
+            </div>
+
+            <button type="submit">
+
+                Login
+
+            </button>
+
+        </form>
+
+        <div class="footer">
+
+            © 2026 Student Management System
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Dashboard | Student Management System</title>
+
+    <link rel="stylesheet" th:href="@{/css/dashboard.css}">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <div class="header">
+
+        <h1>Student Management System</h1>
+
+    </div>
+
+    <!-- ================= NAVIGATION ================= -->
+
+    <div class="menu">
+
+        <a href="/dashboard">Dashboard</a>
+
+        <a href="/add-student">Add Student</a>
+
+        <a href="/view-students">View Students</a>
+
+        <a href="/report">Reports</a>
+
+        <a href="/setting">Settings</a>
+
+        <a href="/">Logout</a>
+
+    </div>
+
+    <!-- ================= MAIN CONTAINER ================= -->
+
+    <div class="container">
+
+        <h2>Dashboard</h2>
+
+        <p class="welcome">
+
+            Welcome to Student Management System
+
+        </p>
+
+        <!-- ================= DASHBOARD CARDS ================= -->
+
+        <div class="card-container">
+
+            <div class="card">
+
+                <h3>Total Students</h3>
+
+                <p th:text="${totalStudents}">0</p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Add Student</h3>
+
+                <a href="/add-student">
+
+                    Go →
+
+                </a>
+
+            </div>
+
+            <div class="card">
+
+                <h3>View Students</h3>
+
+                <a href="/view-students">
+
+                    Go →
+
+                </a>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Reports</h3>
+
+                <a href="/report">
+
+                    Open →
+
+                </a>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Settings</h3>
+
+                <a href="/setting">
+
+                    Open →
+
+                </a>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Logout</h3>
+
+                <a href="/">
+
+                    Logout →
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= SHORTCUT BUTTONS ================= -->
+
+        <div class="buttons">
+
+            <a href="/add-student">
+
+                Add New Student
+
+            </a>
+
+            <a href="/view-students">
+
+                View Student List
+
+            </a>
+
+            <a href="/report">
+
+                Generate Report
+
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+
+    <div class="footer">
+
+        © 2026 Student Management System | Developed using Spring Boot & MySQL
+
+    </div>
+
+</body>
+
+</html>

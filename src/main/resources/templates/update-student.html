@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Update Student</title>
+
+    <link rel="stylesheet" th:href="@{/css/update-student.css}">
+
+</head>
+
+<body>
+
+<div class="header">
+
+    <h1>Student Management System</h1>
+
+</div>
+
+<div class="menu">
+
+    <a href="/dashboard">Dashboard</a>
+
+    <a href="/add-student">Add Student</a>
+
+    <a href="/view-students">View Students</a>
+
+    <a href="/report">Reports</a>
+
+    <a href="/setting">Settings</a>
+
+    <a href="/">Logout</a>
+
+</div>
+
+<div class="container">
+
+    <div class="form-box">
+
+        <h2>Update Student</h2>
+
+        <form th:action="@{/update-student/{id}(id=${student.id})}"
+              th:object="${student}"
+              method="post">
+
+            <div class="form-group">
+
+                <label>Student ID</label>
+
+                <input type="text"
+                       th:field="*{studentId}"
+                       required>
+
+            </div>
+
+            <div class="form-group">
+
+                <label>Student Name</label>
+
+                <input type="text"
+                       th:field="*{name}"
+                       required>
+
+            </div>
+
+            <div class="form-group">
+
+                <label>Email</label>
+
+                <input type="email"
+                       th:field="*{email}"
+                       required>
+
+            </div>
+
+            <div class="form-group">
+
+                <label>Department</label>
+
+                <input type="text"
+                       th:field="*{department}"
+                       required>
+
+            </div>
+
+            <div class="form-group">
+
+                <label>Phone Number</label>
+
+                <input type="text"
+                       th:field="*{phone}"
+                       required>
+
+            </div>
+
+            <div class="form-group">
+
+                <label>Age</label>
+
+                <input type="number"
+                       th:field="*{age}"
+                       required>
+
+            </div>
+
+            <div class="form-group">
+
+                <label>Address</label>
+
+                <textarea th:field="*{address}"></textarea>
+
+            </div>
+
+            <button type="submit">
+
+                Update Student
+
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<div class="footer">
+
+    © 2026 Student Management System
+
+</div>
+
+</body>
+
+</html>

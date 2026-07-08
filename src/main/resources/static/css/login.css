@@ -1,0 +1,208 @@
+/* ==========================================
+        STUDENT MANAGEMENT SYSTEM
+               LOGIN PAGE
+========================================== */
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+    font-family:'Segoe UI',sans-serif;
+
+}
+
+/* ==========================================
+            BODY
+========================================== */
+
+body{
+
+    background:linear-gradient(135deg,#2563eb,#1d4ed8);
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+/* ==========================================
+        LOGIN CONTAINER
+========================================== */
+
+.login-container{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+/* ==========================================
+            LOGIN BOX
+========================================== */
+
+.login-box{
+
+    width:420px;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:15px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.25);
+
+}
+
+/* ==========================================
+            TITLE
+========================================== */
+
+.login-box h1{
+
+    color:#2563eb;
+
+    text-align:center;
+
+    margin-bottom:10px;
+
+    font-size:32px;
+
+}
+
+.login-box p{
+
+    text-align:center;
+
+    color:#64748b;
+
+    margin-bottom:30px;
+
+    font-size:16px;
+
+}
+
+/* ==========================================
+        INPUT GROUP
+========================================== */
+
+.input-group{
+
+    margin-bottom:20px;
+
+}
+
+.input-group label{
+
+    display:block;
+
+    font-weight:bold;
+
+    margin-bottom:8px;
+
+    color:#334155;
+
+}
+
+.input-group input{
+
+    width:100%;
+
+    padding:12px;
+
+    border:1px solid #CBD5E1;
+
+    border-radius:8px;
+
+    font-size:15px;
+
+    transition:.3s;
+
+}
+
+.input-group input:focus{
+
+    outline:none;
+
+    border-color:#2563eb;
+
+    box-shadow:0 0 8px rgba(37,99,235,.20);
+
+}
+
+/* ==========================================
+            BUTTON
+========================================== */
+
+button{
+
+    width:100%;
+
+    padding:13px;
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    font-size:17px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#1d4ed8;
+
+}
+
+/* ==========================================
+            FOOTER
+========================================== */
+
+.footer{
+
+    text-align:center;
+
+    margin-top:25px;
+
+    color:#94A3B8;
+
+    font-size:14px;
+
+}
+
+/* ==========================================
+        RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+.login-box{
+
+    width:90%;
+
+}
+
+}

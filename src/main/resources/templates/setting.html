@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Settings | Student Management System</title>
+    <link rel="stylesheet" th:href="@{/css/setting.css}">
+    <!-- Add FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        function saveSettings(event) {
+            event.preventDefault();
+            // Show a success banner/alert
+            alert("✓ Configuration settings saved successfully!");
+        }
+    </script>
+</head>
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <div class="header">
+        <h1>Student Management System</h1>
+    </div>
+
+    <!-- ================= NAVIGATION ================= -->
+    <div class="menu">
+        <a href="/dashboard">Dashboard</a>
+        <a href="/add-student">Add Student</a>
+        <a href="/view-students">View Students</a>
+        <a href="/report">Reports</a>
+        <a href="/setting">Settings</a>
+        <a href="/">Logout</a>
+    </div>
+
+    <!-- ================= MAIN CONTAINER ================= -->
+    <div class="container">
+        <div class="title-section">
+            <h2>System Settings</h2>
+        </div>
+
+        <form onsubmit="saveSettings(event)">
+            <!-- System Parameters Section -->
+            <div class="settings-section">
+                <h3><i class="fa-solid fa-sliders"></i> General Parameters</h3>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="schoolName">Institution Name</label>
+                        <input type="text" id="schoolName" value="Springfield University" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="academicYear">Active Academic Year</label>
+                        <select id="academicYear">
+                            <option value="2025-2026">2025-2026</option>
+                            <option value="2026-2027" selected>2026-2027</option>
+                            <option value="2027-2028">2027-2028</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="defaultLang">System Language</label>
+                        <select id="defaultLang">
+                            <option value="en" selected>English (US)</option>
+                            <option value="es">Spanish</option>
+                            <option value="fr">French</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="pageSize">Records Per Page</label>
+                        <select id="pageSize">
+                            <option value="10" selected>10 Records</option>
+                            <option value="25">25 Records</option>
+                            <option value="50">50 Records</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feature Toggles Section -->
+            <div class="settings-section">
+                <h3><i class="fa-solid fa-toggle-on"></i> Notification &amp; Database Options</h3>
+                
+                <div class="toggle-group">
+                    <div class="toggle-label">
+                        <span class="toggle-title">Email Notifications</span>
+                        <span class="toggle-desc">Send automated receipt emails to students on registration.</span>
+                    </div>
+                    <label class="switch">
+                        <input type="checkbox" checked>
+                        <span class="slider"></span>
+                    </label>
+                </div>
+
+                <div class="toggle-group">
+                    <div class="toggle-label">
+                        <span class="toggle-title">Automatic Backups</span>
+                        <span class="toggle-desc">Perform automatic database schema backups daily.</span>
+                    </div>
+                    <label class="switch">
+                        <input type="checkbox" checked>
+                        <span class="slider"></span>
+                    </label>
+                </div>
+
+                <div class="toggle-group">
+                    <div class="toggle-label">
+                        <span class="toggle-title">Audit Logging</span>
+                        <span class="toggle-desc">Record detailed administrator logs for audits and changes.</span>
+                    </div>
+                    <label class="switch">
+                        <input type="checkbox">
+                        <span class="slider"></span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="action-buttons">
+                <button type="button" class="btn-secondary" onclick="window.location.href='/dashboard'">Cancel</button>
+                <button type="submit" class="btn-primary">Save Configurations</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+    <div class="footer">
+        © 2026 Student Management System | Global Preferences Configuration
+    </div>
+
+</body>
+</html>

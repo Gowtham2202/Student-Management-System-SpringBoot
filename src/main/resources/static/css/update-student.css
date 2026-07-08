@@ -1,0 +1,221 @@
+/* ==========================================
+        UPDATE STUDENT PAGE
+========================================== */
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+    font-family:'Segoe UI',sans-serif;
+
+}
+
+body{
+
+    background:#eef3f9;
+
+}
+
+/* HEADER */
+
+.header{
+
+    background:#2563eb;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+}
+
+.header h1{
+
+    font-size:30px;
+
+}
+
+/* MENU */
+
+.menu{
+
+    background:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+    padding:15px;
+
+    box-shadow:0 2px 8px rgba(0,0,0,.10);
+
+}
+
+.menu a{
+
+    text-decoration:none;
+
+    color:#2563eb;
+
+    font-weight:bold;
+
+}
+
+.menu a:hover{
+
+    color:#0d47a1;
+
+}
+/* CONTAINER */
+
+.container{
+
+    width:90%;
+
+    margin:40px auto;
+
+}
+
+/* FORM */
+
+.form-box{
+
+    width:700px;
+
+    margin:auto;
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:10px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+}
+
+.form-box h2{
+
+    text-align:center;
+
+    color:#2563eb;
+
+    margin-bottom:30px;
+
+}
+
+.form-group{
+
+    margin-bottom:18px;
+
+}
+
+.form-group label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    font-weight:bold;
+
+}
+
+.form-group input,
+
+.form-group textarea{
+
+    width:100%;
+
+    padding:12px;
+
+    border:1px solid #CBD5E1;
+
+    border-radius:6px;
+
+}
+
+.form-group textarea{
+
+    height:120px;
+
+    resize:none;
+
+}
+
+.form-group input:focus,
+
+.form-group textarea:focus{
+
+    outline:none;
+
+    border-color:#2563eb;
+
+    box-shadow:0 0 5px rgba(37,99,235,.30);
+
+}
+button{
+
+    width:100%;
+
+    padding:13px;
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    border-radius:6px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#0d47a1;
+
+}
+
+.footer{
+
+    margin-top:40px;
+
+    background:#2563eb;
+
+    color:white;
+
+    text-align:center;
+
+    padding:15px;
+
+}
+
+@media(max-width:768px){
+
+.menu{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.form-box{
+
+    width:95%;
+
+}
+
+}

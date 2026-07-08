@@ -1,0 +1,256 @@
+/* ==========================================
+        REPORTS CSS
+        STUDENT MANAGEMENT SYSTEM
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #eef3f9;
+}
+
+/* HEADER */
+.header {
+    background: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    box-shadow: 0 3px 10px rgba(0,0,0,.15);
+}
+
+.header h1 {
+    font-size: 30px;
+}
+
+/* NAVIGATION MENU */
+.menu {
+    background: white;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 15px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.10);
+}
+
+.menu a {
+    text-decoration: none;
+    color: #2563eb;
+    font-size: 17px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.menu a:hover {
+    color: #0d47a1;
+}
+
+/* CONTAINER */
+.container {
+    width: 95%;
+    max-width: 1200px;
+    margin: 35px auto;
+}
+
+.title-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 15px;
+}
+
+.title-section h2 {
+    color: #1e293b;
+    font-size: 28px;
+}
+
+.print-btn {
+    background: #10b981;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 15px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.print-btn:hover {
+    background: #059669;
+}
+
+/* METRICS CARDS */
+.metrics-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.metric-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.08);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.metric-info h3 {
+    font-size: 15px;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+}
+
+.metric-value {
+    font-size: 32px;
+    font-weight: bold;
+    color: #1e293b;
+}
+
+.metric-icon {
+    font-size: 40px;
+    color: #3b82f6;
+    opacity: 0.8;
+}
+
+/* LAYOUT GRID FOR REPORT DETAILS */
+.report-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+@media(max-width: 900px) {
+    .report-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* CARD DETAILS */
+.detail-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.08);
+}
+
+.detail-card h3 {
+    color: #1e293b;
+    margin-bottom: 20px;
+    font-size: 18px;
+    border-bottom: 1px solid #f1f5f9;
+    padding-bottom: 10px;
+}
+
+/* DEPARTMENT BREAKDOWN */
+.dept-list {
+    list-style: none;
+}
+
+.dept-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px dashed #e2e8f0;
+}
+
+.dept-item:last-child {
+    border-bottom: none;
+}
+
+.dept-name {
+    font-weight: 600;
+    color: #475569;
+}
+
+.dept-count {
+    background: #dbeafe;
+    color: #1e40af;
+    padding: 4px 12px;
+    border-radius: 9999px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* STUDENT TABLE LIST */
+.table-wrapper {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,.08);
+}
+
+.table-wrapper table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table-wrapper th {
+    background: #f8fafc;
+    color: #475569;
+    text-align: left;
+    padding: 15px;
+    border-bottom: 2px solid #e2e8f0;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.table-wrapper td {
+    padding: 14px 15px;
+    border-bottom: 1px solid #f1f5f9;
+    color: #334155;
+    font-size: 15px;
+}
+
+.table-wrapper tr:hover {
+    background: #f8fafc;
+}
+
+/* FOOTER */
+.footer {
+    background: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* PRINT MEDIA RULES */
+@media print {
+    body {
+        background: white;
+    }
+    .header, .menu, .print-btn, .footer {
+        display: none !important;
+    }
+    .container {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+    .report-grid {
+        grid-template-columns: 1fr;
+    }
+    .detail-card, .metric-card {
+        box-shadow: none;
+        border: 1px solid #e2e8f0;
+    }
+}

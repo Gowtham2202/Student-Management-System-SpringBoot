@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Reports | Student Management System</title>
+    <link rel="stylesheet" th:href="@{/css/report.css}">
+    <!-- Add FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <div class="header">
+        <h1>Student Management System</h1>
+    </div>
+
+    <!-- ================= NAVIGATION ================= -->
+    <div class="menu">
+        <a href="/dashboard">Dashboard</a>
+        <a href="/add-student">Add Student</a>
+        <a href="/view-students">View Students</a>
+        <a href="/report">Reports</a>
+        <a href="/setting">Settings</a>
+        <a href="/">Logout</a>
+    </div>
+
+    <!-- ================= MAIN CONTAINER ================= -->
+    <div class="container">
+        <div class="title-section">
+            <h2>System Analytical Reports</h2>
+            <button class="print-btn" onclick="window.print()">
+                <i class="fa-solid fa-print"></i> Print Report
+            </button>
+        </div>
+
+        <!-- ================= METRICS CARDS ================= -->
+        <div class="metrics-container">
+            <div class="metric-card">
+                <div class="metric-info">
+                    <h3>Total Students</h3>
+                    <p class="metric-value" th:text="${totalStudents}">0</p>
+                </div>
+                <div class="metric-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+            </div>
+
+            <div class="metric-card">
+                <div class="metric-info">
+                    <h3>Average Age</h3>
+                    <p class="metric-value" th:text="${averageAge} + ' yrs'">0.0 yrs</p>
+                </div>
+                <div class="metric-icon">
+                    <i class="fa-solid fa-calculator"></i>
+                </div>
+            </div>
+
+            <div class="metric-card">
+                <div class="metric-info">
+                    <h3>Active Departments</h3>
+                    <p class="metric-value" th:text="${deptCounts.size()}">0</p>
+                </div>
+                <div class="metric-icon">
+                    <i class="fa-solid fa-network-wired"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- ================= REPORT GRID ================= -->
+        <div class="report-grid">
+            
+            <!-- Department Breakdown Card -->
+            <div class="detail-card">
+                <h3>Department Summary</h3>
+                <ul class="dept-list">
+                    <li class="dept-item" th:each="entry : ${deptCounts}">
+                        <span class="dept-name" th:text="${entry.key}">Computer Science</span>
+                        <span class="dept-count" th:text="${entry.value} + ' Students'">0 Students</span>
+                    </li>
+                    <li class="dept-item" th:if="${deptCounts.isEmpty()}">
+                        <span class="dept-name" style="color: #94a3b8; font-style: italic;">No departments recorded</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Student Summary Table -->
+            <div class="detail-card">
+                <h3>Student List Overview</h3>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Student ID</th>
+                                <th>Name</th>
+                                <th>Department</th>
+                                <th>Age</th>
+                                <th>Phone</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr th:each="student : ${students}">
+                                <td th:text="${student.studentId}">S101</td>
+                                <td th:text="${student.name}">John Doe</td>
+                                <td th:text="${student.department}">CSE</td>
+                                <td th:text="${student.age}">21</td>
+                                <td th:text="${student.phone}">123-456-7890</td>
+                            </tr>
+                            <tr th:if="${students.isEmpty()}">
+                                <td colspan="5" style="text-align: center; color: #94a3b8; padding: 25px;">
+                                    No student records found. Add students to generate the overview list.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+    <div class="footer">
+        © 2026 Student Management System | Academic Analytics Report
+    </div>
+
+</body>
+</html>
